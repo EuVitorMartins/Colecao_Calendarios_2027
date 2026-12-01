@@ -1,0 +1,29 @@
+COLEÇÃO DE CALENDÁRIOS 2027 — UPSELL WIAPY
+
+UPSELL: R$14,90
+DOWNSELL: R$7,45 (50% OFF)
+
+Estrutura: index.html + style.css + script.js + assets/
+
+Os dois links de aceitação da Wiapy estão no início de script.js:
+- https://pay.wiapy.com/checkout/6b0ee6cea3f9e70cf1147abc
+- https://pay.wiapy.com/checkout/6b0ee949a3f9e70cf115b306
+
+O SDK oficial https://wiapy.com/sell/1.0.0/sell.min.js é carregado no head da página.
+O botão do upsell é criado pelo initWiapyUpsell em #wiapy_upsell.
+O downsell usa um iframe srcdoc isolado, com outra instância oficial do SDK e do mesmo ID #wiapy_upsell, evitando conflito de IDs.
+
+RECUSA: o SDK forneceu https://wiapy.com/login. Esse endereço é uma tela de login, e pode não ser o destino desejado para o COMPRADOR após a recusa. Antes de publicar, configure RECUSA_FINAL_URL em script.js com a URL correta de confirmação/continuação de compra, se a Wiapy disponibilizar uma.
+
+FUNCIONAMENTO:
+- Não, obrigado na página: abre o downsell em pop-up.
+- Voltar no navegador: tenta abrir o downsell uma única vez.
+- Exit-intent no desktop, após 7s: abre o pop-up.
+- Recusar no pop-up: redireciona para RECUSA_FINAL_URL.
+- Fechar pop-up pelo X ou Esc: fecha sem efetuar compra.
+- Botões verdes de aceitação: controlados pelo SDK da Wiapy.
+
+ATENÇÃO:
+- Não é possível garantir pop-up personalizado quando o cliente fecha a aba ou encerra o app.
+- Teste os botões oficiais com um pedido real de teste no ambiente de produção. O SDK externo não foi executado neste ambiente.
+- Confirme na Wiapy que o upsell de página externa e os links de aceitação estão associados à compra anterior.
