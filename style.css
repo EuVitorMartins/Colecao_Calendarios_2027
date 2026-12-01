@@ -38,3 +38,9 @@ body.popup-open { overflow:hidden; }
 .wiapy-checkout--popup{margin:9px auto 0;}
 #downsellFrame { width:100%; height:98px; background:transparent; border:0; display:block; overflow:hidden; }
 @media (max-width:600px){#downsellFrame{height:112px}.popup-panel{padding:23px 16px 16px}.popup-products{margin:10px auto}.popup-products img{max-width:85px;aspect-ratio:4/5}.popup-panel h2{margin-top:12px}}
+
+/* Wiapy renderizado diretamente no documento principal (sem iframe) */
+#downsellWiapyMount { width:100%; }
+.fallback-link { display:block; width:100%; max-width:100%; box-sizing:border-box; padding:16px 12px; text-align:center; text-decoration:none; background:#00d769; color:#073b22; font-weight:800; border-radius:10px; margin-top:8px; }
+.fallback-link[hidden] { display:none!important; }
+.fallback-link:hover { background:#00b85a; }

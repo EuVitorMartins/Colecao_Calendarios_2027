@@ -21,7 +21,11 @@
     <p class="popup-strike">Antes R$14,90</p>
     <div class="popup-price">R$7,45</div>
     <p class="popup-saving">Você economiza 50%</p>
-    <div class="wiapy-checkout wiapy-checkout--popup"><iframe id="downsellFrame" title="Aceitar oferta especial de calendários por R$7,45" loading="lazy" scrolling="no"></iframe></div>
+    <div class="wiapy-checkout wiapy-checkout--popup">
+      <div id="downsellWiapyMount" aria-label="Botão oficial Wiapy do downsell"></div>
+      <p class="sdk-hint" id="downsellStatus" role="status" aria-live="polite">Carregando oferta especial…</p>
+      <a id="downsellFallback" class="primary fallback-link" href="https://pay.wiapy.com/checkout/6b0ee949a3f9e70cf115b306" hidden>SIM, QUERO APROVEITAR POR R$7,45</a>
+    </div>
     <button type="button" class="no" data-finish>Não, obrigado. Continuar sem os calendários.</button>
     <p class="micro">Oferta opcional. Você pode continuar sem adicionar nada.</p>
   </section>
